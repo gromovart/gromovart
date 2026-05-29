@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Founder & CEO at Lambix</b> · AI-боты и автоматизация для малого бизнеса<br>
-  Go · TypeScript · Node.js · Трейдер Bybit
+  Go · TypeScript · Node.js
 </p>
 
 <p align="center">
